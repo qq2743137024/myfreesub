@@ -44,7 +44,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
@@ -54,90 +54,21 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe",
-      "server": "46.29.255.123",
-      "server_port": 59539,
-      "uuid": "30572b57-f5ab-4eb8-82d4-a24d399b99f6",
+      "server": "89.125.234.92",
+      "server_port": 443,
+      "uuid": "018cc321-b683-400c-84df-9f94fc14e44f",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare-dns.com",
+        "server_name": "c3f5cb9e.fi23.h1clayd.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "R6mPqCsjZMWauci4LHw7Qp1LGKmBd-sxMXplyOn9bSQ",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe",
-      "server": "45.9.18.119",
-      "server_port": 443,
-      "uuid": "bedea47f-393b-4064-a80d-443ffb1b4e10",
-      "tls": {
-        "enabled": true,
-        "server_name": "weikeduo.dpdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pyip=ProxyIP.SE.CMLiussss.net",
-        "headers": {
-          "Host": "weikeduo.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe",
-      "server": "37.203.209.26",
-      "server_port": 443,
-      "uuid": "bedea47f-393b-4064-a80d-443ffb1b4e10",
-      "tls": {
-        "enabled": true,
-        "server_name": "weikeduo.dpdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pyip=ProxyIP.SE.CMLiussss.net",
-        "headers": {
-          "Host": "weikeduo.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 07 - xiaohe",
-      "server": "193.68.89.220",
-      "server_port": 443,
-      "uuid": "bedea47f-393b-4064-a80d-443ffb1b4e10",
-      "tls": {
-        "enabled": true,
-        "server_name": "weikeduo.dpdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pyip=ProxyIP.SE.CMLiussss.net",
-        "headers": {
-          "Host": "weikeduo.dpdns.org"
+          "public_key": "IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4",
+          "short_id": "aaf5efcafe9a1b1e"
         }
       }
     },
@@ -149,10 +80,7 @@
         "🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe",
         "🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe",
         "🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 07 - xiaohe"
+        "🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe"
       ]
     },
     {
@@ -162,10 +90,7 @@
         "🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe",
         "🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe",
         "🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 06 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 07 - xiaohe"
+        "🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

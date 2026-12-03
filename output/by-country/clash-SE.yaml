@@ -27,18 +27,16 @@ proxies:
   grpc-opts:
     grpc-service-name: stats.v1.MetricsService
 - name: 🇸🇪 瑞典 (Sweden) 03 - xiaohe
-  server: 138.199.55.246
-  port: 52014
+  server: 5.178.109.174
+  port: 14430
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 5.178.109.174
 - name: 🇸🇪 瑞典 (Sweden) 04 - xiaohe
   server: 62.93.166.168
   port: 52014
@@ -64,18 +62,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 06 - xiaohe
-  server: 2.26.124.209
-  port: 443
+  server: 138.199.55.246
+  port: 52014
   udp: true
   type: vless
-  uuid: 848951d4-c5a5-484c-897d-d777929bcdc2
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk
-    short-id: '54325343'
-  servername: gateway.icloud.com
-  client-fingerprint: firefox
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ios
 - name: 🇸🇪 瑞典 (Sweden) 07 - xiaohe
   server: 138.124.86.230
   port: 48115
@@ -85,250 +83,21 @@ proxies:
   tls: true
   servername: 138-124-86-230.sslip.io
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
 - name: 🇸🇪 瑞典 (Sweden) 08 - xiaohe
-  server: 196.196.5.26
-  port: 443
+  server: 138.199.55.230
+  port: 1270
   udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: weikeduo.dpdns.org
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
-- name: 🇸🇪 瑞典 (Sweden) 09 - xiaohe
-  server: 89.125.76.10
-  port: 443
-  udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
-- name: 🇸🇪 瑞典 (Sweden) 10 - xiaohe
-  server: 193.168.197.68
-  port: 443
-  udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
-- name: 🇸🇪 瑞典 (Sweden) 11 - xiaohe
-  server: 185.58.115.45
-  port: 443
-  udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
-- name: 🇸🇪 瑞典 (Sweden) 12 - xiaohe
-  server: 141.98.161.36
-  port: 443
-  udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
-- name: 🇸🇪 瑞典 (Sweden) 13 - xiaohe
-  server: 70.34.194.51
-  port: 443
-  udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
-- name: 🇸🇪 瑞典 (Sweden) 14 - xiaohe
-  server: 196.196.5.28
-  port: 443
-  udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
-- name: 🇸🇪 瑞典 (Sweden) 15 - xiaohe
-  server: 5.175.236.54
-  port: 443
-  udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
-- name: 🇸🇪 瑞典 (Sweden) 16 - xiaohe
-  server: 84.32.154.0
-  port: 443
-  udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
-- name: 🇸🇪 瑞典 (Sweden) 17 - xiaohe
-  server: 51.20.202.203
-  port: 443
-  udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
-- name: 🇸🇪 瑞典 (Sweden) 18 - xiaohe
-  server: 5.175.236.58
-  port: 443
-  udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
-- name: 🇸🇪 瑞典 (Sweden) 19 - xiaohe
-  server: 185.159.75.65
-  port: 443
-  udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
-- name: 🇸🇪 瑞典 (Sweden) 20 - xiaohe
-  server: 206.168.215.172
-  port: 443
-  udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
-- name: 🇸🇪 瑞典 (Sweden) 21 - xiaohe
-  server: 87.251.85.34
-  port: 443
-  udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
-- name: 🇸🇪 瑞典 (Sweden) 22 - xiaohe
-  server: 46.249.103.176
-  port: 443
-  udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
-- name: 🇸🇪 瑞典 (Sweden) 23 - xiaohe
-  server: ProxyIP.SE.CMLiussss.net
-  port: 443
-  udp: true
-  type: vless
-  uuid: bedea47f-393b-4064-a80d-443ffb1b4e10
-  tls: true
-  servername: weikeduo.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: weikeduo.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -342,21 +111,6 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 06 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 07 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 08 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 09 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 10 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 11 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 12 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 13 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 14 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 15 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 16 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 17 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 18 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 19 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 20 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 21 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 22 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 23 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -370,20 +124,5 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 06 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 07 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 08 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 09 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 10 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 11 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 12 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 13 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 14 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 15 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 16 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 17 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 18 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 19 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 20 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 21 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 22 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 23 - xiaohe
 rules:
 - MATCH,PROXIES
