@@ -9,16 +9,16 @@ proxies:
   port: 443
   udp: true
   type: hysteria2
-  password: ae5338ae-9a70-58c9-3d47-7d54a5675715
-  sni: ea47f944-tmm5c0-tv7dx2-py5w.nw4.hyhuawei.com
+  password: 861726bb-c61a-b0e0-99fa-5ddfdcf21902
+  sni: 6b198304-tpneo0-ttxkqc-e06r.nw4.hyhuawei.com
   skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  server: 016e3bab-tpneo0-tpsg94-1jbj0.hk3.hyhuawei.com
+  server: 119.236.249.180
   port: 443
   udp: true
   type: hysteria2
-  password: b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9
-  sni: 016e3bab-tpneo0-tpsg94-1jbj0.hk3.hyhuawei.com
+  password: 336501b6-51d2-11ee-a993-f23c9164ca5d
+  sni: d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
