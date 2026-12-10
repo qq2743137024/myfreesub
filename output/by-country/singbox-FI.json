@@ -6,22 +6,25 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 01 - xiaohe",
-      "server": "84.75.64.127",
-      "server_port": 25353,
-      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
-      "flow": "xtls-rprx-vision",
+      "server": "ad6bb4g.fi21.hopnode.icu",
+      "server_port": 443,
+      "uuid": "e42b7d8e-7754-462a-8385-577de9fd117b",
       "tls": {
         "enabled": true,
-        "server_name": "storage-finland.peregrine-sub.net",
+        "server_name": "ad6bb4g.fi21.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY",
-          "short_id": "664b92f5168dd1b4"
+          "public_key": "rkax-LU-XEcZT3AWVKkSZPb17QpoSHJcU3yAGcQlmSo",
+          "short_id": "5b16341515b4d808"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "7fd13c9b9cee"
       }
     },
     {
