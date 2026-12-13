@@ -6,20 +6,17 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
-      "server": "222.167.237.236",
+      "server": "222.167.237.177",
       "server_port": 443,
-      "uuid": "ec1df061-d747-4624-9bc6-439ddc5fa945",
+      "uuid": "f4a16e97-d212-4693-aca6-156e7ae21d28",
       "tls": {
         "enabled": true,
-        "server_name": "tansy-crest.cdn.cachefleet.com",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ]
+        "server_name": "myrtle-sound.cdn.cachefleet.com",
+        "insecure": false
       },
       "transport": {
         "type": "grpc",
-        "service_name": "3fa1cdac1830d911"
+        "service_name": "86851c9f1da3ba07"
       }
     },
     {
@@ -37,28 +34,7 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
-      "server": "201.24.125.191",
-      "server_port": 25570,
-      "uuid": "740b9c33-3f1a-4269-bd09-a9fa7e4a80c1",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "kookas.fi",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
-          "short_id": "43dcff53849b81e6"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
-      "server": "95.174.92.103",
+      "server": "176.109.108.223",
       "server_port": 443,
       "uuid": "7e38bd8f-c4b6-49c4-8b53-4efb7055dce5",
       "flow": "xtls-rprx-vision",
@@ -67,13 +43,60 @@
         "server_name": "user-ru24.nfnpx.online",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
           "public_key": "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30",
           "short_id": "ce4cd8d433634055"
         }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
+      "server": "46.243.234.101",
+      "server_port": 445,
+      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
+      "tls": {
+        "enabled": true,
+        "server_name": "passport.yandex.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
+          "short_id": ""
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - xiaohe",
+      "server": "168.113.140.19",
+      "server_port": 443,
+      "uuid": "c12e8e70-410d-4fb5-9409-b0068b8999f4",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.juk.su",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
       }
     },
     {
@@ -84,7 +107,8 @@
         "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
         "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
         "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
-        "🇷🇺 俄罗斯 (Russia) 04 - xiaohe"
+        "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
+        "🇷🇺 俄罗斯 (Russia) 05 - xiaohe"
       ]
     },
     {
@@ -94,7 +118,8 @@
         "🇷🇺 俄罗斯 (Russia) 01 - xiaohe",
         "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
         "🇷🇺 俄罗斯 (Russia) 03 - xiaohe",
-        "🇷🇺 俄罗斯 (Russia) 04 - xiaohe"
+        "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
+        "🇷🇺 俄罗斯 (Russia) 05 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
