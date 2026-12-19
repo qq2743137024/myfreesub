@@ -81,7 +81,7 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: in-152.67.8.205-0200
+      Host: in-152.67.8.205-0242
 proxy-groups:
 - name: PROXIES
   type: select
