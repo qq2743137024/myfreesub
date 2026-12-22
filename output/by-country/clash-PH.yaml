@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇭 菲律宾 (Philippines) 01 - xiaohe
-  server: 217.119.143.9
+  server: 217.119.143.18
   port: 52014
   udp: true
   type: vless
@@ -29,7 +29,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇭 菲律宾 (Philippines) 03 - xiaohe
-  server: 217.119.143.18
+  server: 217.119.143.9
   port: 52014
   udp: true
   type: vless

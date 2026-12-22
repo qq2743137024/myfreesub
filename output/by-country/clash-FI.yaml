@@ -41,18 +41,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 05 - xiaohe
-  server: 77.83.247.149
+  server: 177.3.214.49
   port: 443
   udp: true
   type: vless
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  uuid: 35484903-0498-47d5-ac77-696b84e06754
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+    public-key: 2LwLDscq3fVaACeFETnFOhK7sg8vt0LMOVWy17mw6VY
+    short-id: da4d87fa
+  servername: idjb.pashalloh.org
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
