@@ -16,16 +16,16 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
-  server: app.streamru19.net
-  port: 443
+  server: 87.86.208.8
+  port: 1270
   udp: true
-  type: vless
-  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: app.streamru19.net
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
