@@ -43,16 +43,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇱 以色列 (Israel) 05 - xiaohe
-  server: 79.176.255.6
-  port: 11371
+  server: 64.176.171.17
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 4d315835-150b-487f-af54-b17bf9d13eea
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: rMw-paC-6_MtAsw_bRoTGQ92SoIpVij8nu4rylJ_rwo
+    short-id: af56ef3502da0b97
+  servername: www.tau.ac.il
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

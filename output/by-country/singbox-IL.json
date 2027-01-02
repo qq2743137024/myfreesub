@@ -54,16 +54,24 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇮🇱 以色列 (Israel) 05 - xiaohe",
-      "server": "79.176.255.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "64.176.171.17",
+      "server_port": 443,
+      "uuid": "4d315835-150b-487f-af54-b17bf9d13eea",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "www.tau.ac.il",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "rMw-paC-6_MtAsw_bRoTGQ92SoIpVij8nu4rylJ_rwo",
+          "short_id": "af56ef3502da0b97"
+        }
       }
     },
     {
